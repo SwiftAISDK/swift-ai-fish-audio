@@ -22,7 +22,8 @@
       "Sources/SwiftAIFishAudio/FishAudioHTTPConfiguration.swift",
       "Sources/SwiftAIFishAudio/FishAudioModels.swift",
       "Sources/SwiftAIFishAudio/FishAudioProvider.swift",
-      "Sources/SwiftAIFishAudio/FishAudioProviderSettings.swift"
+      "Sources/SwiftAIFishAudio/FishAudioProviderSettings.swift",
+      "Sources/SwiftAIFishAudio/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIFishAudioTests/FishAudioProviderTests.swift",

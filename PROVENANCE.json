@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-fish-audio",
-  "version": "1.1.4",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.2.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/fish-audio 3.0.61 to 3.0.63. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/fish-audio 3.0.66.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-fish-audio",
   "upstream": [
     {
       "name": "@ai-sdk/fish-audio",
-      "reviewedVersion": "3.0.63",
+      "reviewedVersion": "3.0.66",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.fishAudio`, `FishAudioProvider`, `FishAudioSpeechModel`, `FishAudioTranscriptionModel`, `FishAudio*Tests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.fishAudio`, `FishAudioProvider`, `FishAudioSpeechModel`, `FishAudioTranscriptionModel`, `FishAudio*Tests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-WAIuMQPKL6CUdZ67Nsv8F9kENruWG5P+/5w4ikifzX8o1oTV0OJF9oHT0Cz0RlRVQNDSZ852UvvD0N9eJ4OuMA==",
-      "sourceRef": "npm:@ai-sdk/fish-audio@3.0.63",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-TDvbWr2Gbe4RnrD9cN7Def7kqHemsbapSQuwOrtgBtRxllNNR61HwR+v/cslE6GI5Axa1XJurDCLP1hb1VQqJQ==",
+      "sourceRef": "npm:@ai-sdk/fish-audio@3.0.66",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -58,7 +58,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Porting/map.json",
-      "sha256": "31785adc5e0caf61fe9fefce2216500b3121388ec0979bed0b00ca0259b44ea8"
+      "sha256": "d77e93e9b84374c3cec6ecd980c9e4f4fc6c93e4811776bf0e51fbb995212f9d"
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/README.md",
@@ -74,23 +74,27 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Sources/SwiftAIFishAudio/FishAudioProvider.swift",
-      "sha256": "e20f43e85a1d0f17e992abe162784d7f9fd11275095b6acbddf4677fe02caadb"
+      "sha256": "932c3d964afeaefa3013b6df4c79eb31c2170b2a464c7706a948e1ae94473722"
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Sources/SwiftAIFishAudio/FishAudioProviderSettings.swift",
       "sha256": "038938dcc72e2f214e7cc979f5a93aa31f8b72499ec68d48f6d59edec4d83bb6"
     },
     {
+      "canonicalPath": "Packages/swift-ai-fish-audio/Sources/SwiftAIFishAudio/PublishedModelCapabilities.swift",
+      "sha256": "531a28adb425853eb0c95aac09c730201466c7dd0c322b36b464c68edc460f2f"
+    },
+    {
       "canonicalPath": "Packages/swift-ai-fish-audio/Tests/SwiftAIFishAudioTests/FishAudioProviderTests.swift",
-      "sha256": "6ca4828ac6d954add840d843b9d4bc4154b4c2f3ec265aeb35cd10fab5ae351a"
+      "sha256": "cd9bcfc93038190f8090278509af238ede0e90d80d31d93a2f97555e72e2fd78"
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Tests/SwiftAIFishAudioTests/FishAudioSpeechModelTests.swift",
-      "sha256": "b1c1097ec9945533577489a51c5cfa7c15e37c720540cb8e5bd26238a5c901b6"
+      "sha256": "80aab420dbe232a689a689b8200d0c8084b6a7db4eb59cac180b9a0590781ac9"
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Tests/SwiftAIFishAudioTests/FishAudioTranscriptionModelTests.swift",
-      "sha256": "1f13c019473d0d7063e1d5dbf07bbf4e59d926b1a71a9da17c5f90675f905b34"
+      "sha256": "9c4c7d092ae5a6726c9e9cf0763686e154f6349604f03fc5d3afdcc26b539b57"
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Tests/SwiftAIFishAudioTests/FixtureDownloadTransport.swift",
