@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/fish-audio",
-      "reviewedVersion": "3.0.66",
+      "reviewedVersion": "3.0.70",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.fishAudio`, `FishAudioProvider`, `FishAudioSpeechModel`, `FishAudioTranscriptionModel`, `FishAudio*Tests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.fishAudio`, `FishAudioProvider`, `FishAudioSpeechModel`, `FishAudioTranscriptionModel`, `FishAudio*Tests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-TDvbWr2Gbe4RnrD9cN7Def7kqHemsbapSQuwOrtgBtRxllNNR61HwR+v/cslE6GI5Axa1XJurDCLP1hb1VQqJQ==",
-      "sourceRef": "npm:@ai-sdk/fish-audio@3.0.66",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-gYe5D+MCU1bFZ6BLmqp1/SJKV3VJKB6wzPu06l72+HLBbrk9fCubkGTxwDELQL2QaSfDqOLauC3ZCFPLZQIuNQ==",
+      "sourceRef": "npm:@ai-sdk/fish-audio@3.0.70",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/fish-audio request identity to 3.0.70."
     }
   ]
 }
