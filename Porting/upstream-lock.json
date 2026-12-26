@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/fish-audio",
-      "reviewedVersion": "3.0.70",
+      "reviewedVersion": "3.0.78",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.fishAudio`, `FishAudioProvider`, `FishAudioSpeechModel`, `FishAudioTranscriptionModel`, `FishAudio*Tests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-fish-audio/Porting/map.json and the package test suite. Matching-release comparison for 3.0.70 to 3.0.78.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-gYe5D+MCU1bFZ6BLmqp1/SJKV3VJKB6wzPu06l72+HLBbrk9fCubkGTxwDELQL2QaSfDqOLauC3ZCFPLZQIuNQ==",
-      "sourceRef": "npm:@ai-sdk/fish-audio@3.0.70",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-uFRcHAv2xD50X2r8vBq2vTqwHqWQmu1Twn2YAkYdRVwzWjgWQThpv4z/BbN9BvTmvAkUEG/f4h7gWvF4N7u9QA==",
+      "sourceRef": "npm:@ai-sdk/fish-audio@3.0.78",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/fish-audio request identity to 3.0.70."
+      "contractReview": "Send the transcription model in the model header. Preserve existing multipart fields and authentication."
     }
   ]
 }

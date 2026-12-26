@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.1
+## 1.2.2
 
-- Refresh the @ai-sdk/fish-audio request identity to 3.0.70.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Send the transcription model ID in the model header.
+  Compatibility: The existing transcription options remain available. Requires SwiftAI core 2.0.0.

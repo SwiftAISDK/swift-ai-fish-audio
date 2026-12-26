@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-fish-audio",
-  "version": "1.2.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.2.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/fish-audio request identity to 3.0.70.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Send the transcription model ID in the model header.",
+      "compatibility": "The existing transcription options remain available. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-fish-audio",
   "upstream": [
     {
       "name": "@ai-sdk/fish-audio",
-      "reviewedVersion": "3.0.70",
+      "reviewedVersion": "3.0.78",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.fishAudio`, `FishAudioProvider`, `FishAudioSpeechModel`, `FishAudioTranscriptionModel`, `FishAudio*Tests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-fish-audio/Porting/map.json and the package test suite. Matching-release comparison for 3.0.70 to 3.0.78.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-gYe5D+MCU1bFZ6BLmqp1/SJKV3VJKB6wzPu06l72+HLBbrk9fCubkGTxwDELQL2QaSfDqOLauC3ZCFPLZQIuNQ==",
-      "sourceRef": "npm:@ai-sdk/fish-audio@3.0.70",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-uFRcHAv2xD50X2r8vBq2vTqwHqWQmu1Twn2YAkYdRVwzWjgWQThpv4z/BbN9BvTmvAkUEG/f4h7gWvF4N7u9QA==",
+      "sourceRef": "npm:@ai-sdk/fish-audio@3.0.78",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/fish-audio request identity to 3.0.70."
+      "contractReview": "Send the transcription model in the model header. Preserve existing multipart fields and authentication."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -70,11 +70,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Sources/SwiftAIFishAudio/FishAudioModels.swift",
-      "sha256": "d5906acfd25dd5c2febd0a7bed9cba52fbaae39326d795d17e892bdbd982a8b7"
+      "sha256": "5fca753594ca7712e1c67a49b85d5bf9cc2522d47905dedb32e3ae7373c05add"
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Sources/SwiftAIFishAudio/FishAudioProvider.swift",
-      "sha256": "3558e2010d1f15a7eb48dc698c89763787a62b3555b1ab6bb4a727baa1677a18"
+      "sha256": "6a5a9d9624d546e7e8a1c3835298eb6292f524faf7297405ba83468d9d690ef5"
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Sources/SwiftAIFishAudio/FishAudioProviderSettings.swift",
@@ -82,19 +82,19 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Sources/SwiftAIFishAudio/PublishedModelCapabilities.swift",
-      "sha256": "b78bbef2069981bb98468e0b04f96cf253bbb9ea692c915c6058cd8a951ff20b"
+      "sha256": "b4505d89972b0ba172ca9278840edbe8323e25ddf76f5d138ccc0015099bba15"
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Tests/SwiftAIFishAudioTests/FishAudioProviderTests.swift",
-      "sha256": "293a18ad4514ae83925e4d8b2682fb3be97d0ec200c23a6b87439cff69c3383c"
+      "sha256": "291fd432ccaa649085e6b9e23039f65cd16a623c41b1e555b5252e337a10074f"
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Tests/SwiftAIFishAudioTests/FishAudioSpeechModelTests.swift",
-      "sha256": "9452fe5f1f90c3e75025290d482cf9a1a96c46ea5556cf88f8d0fb036f09da71"
+      "sha256": "a4c3f460444fe8364ebf2b29621237f9ba01c08b460139c9932344d6786766f4"
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Tests/SwiftAIFishAudioTests/FishAudioTranscriptionModelTests.swift",
-      "sha256": "318664c0c42d733e652d3995a74807677cb58c3b2daa720fccf8e0b4c80c4e2a"
+      "sha256": "e626787101219c49cbe32965ccd85e3bfb7a073efd9a0a37d5493780aad0b494"
     },
     {
       "canonicalPath": "Packages/swift-ai-fish-audio/Tests/SwiftAIFishAudioTests/FixtureDownloadTransport.swift",
